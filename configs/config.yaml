@@ -1,0 +1,31 @@
+seed: 42
+data_path: data/processed_cells.csv
+test_cells_per_class: 6
+
+columns:
+  cell_id: null
+  label: null
+
+features:
+  - height
+  - roughness
+  - length
+  - width
+  - aspect_ratio
+  - adhesion
+  - modulus
+
+baseline_models:
+  random_forest: true
+  svm_rbf: true
+  xgboost: true
+  mlp: true
+
+supcon:
+  enabled: true
+  embedding_dim: 16
+  hidden_dim: 64
+  batch_size: 64
+  epochs: 200
+  temperature: 0.07
+  learning_rate: 0.001

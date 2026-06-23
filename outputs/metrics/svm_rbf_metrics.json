@@ -1,0 +1,111 @@
+{
+  "observation_accuracy": 0.9944444444444445,
+  "observation_macro_f1": 0.9944440586151817,
+  "observation_classification_report": {
+    "HCC-LM3": {
+      "precision": 0.9836065573770492,
+      "recall": 1.0,
+      "f1-score": 0.9917355371900827,
+      "support": 60.0
+    },
+    "HepG2": {
+      "precision": 1.0,
+      "recall": 0.9833333333333333,
+      "f1-score": 0.9915966386554622,
+      "support": 60.0
+    },
+    "THLE-2": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 60.0
+    },
+    "accuracy": 0.9944444444444445,
+    "macro avg": {
+      "precision": 0.9945355191256832,
+      "recall": 0.9944444444444445,
+      "f1-score": 0.9944440586151817,
+      "support": 180.0
+    },
+    "weighted avg": {
+      "precision": 0.994535519125683,
+      "recall": 0.9944444444444445,
+      "f1-score": 0.9944440586151817,
+      "support": 180.0
+    }
+  },
+  "observation_confusion_matrix": [
+    [
+      60,
+      0,
+      0
+    ],
+    [
+      1,
+      59,
+      0
+    ],
+    [
+      0,
+      0,
+      60
+    ]
+  ],
+  "labels": [
+    "HCC-LM3",
+    "HepG2",
+    "THLE-2"
+  ],
+  "cell_accuracy": 1.0,
+  "cell_macro_f1": 1.0,
+  "cell_classification_report": {
+    "HCC-LM3": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "HepG2": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "THLE-2": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 18.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 18.0
+    }
+  },
+  "cell_confusion_matrix": [
+    [
+      6,
+      0,
+      0
+    ],
+    [
+      0,
+      6,
+      0
+    ],
+    [
+      0,
+      0,
+      6
+    ]
+  ]
+}

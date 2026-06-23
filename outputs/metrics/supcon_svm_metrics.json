@@ -1,0 +1,111 @@
+{
+  "observation_accuracy": 0.9555555555555556,
+  "observation_macro_f1": 0.9553571428571429,
+  "observation_classification_report": {
+    "HCC-LM3": {
+      "precision": 0.8823529411764706,
+      "recall": 1.0,
+      "f1-score": 0.9375,
+      "support": 60.0
+    },
+    "HepG2": {
+      "precision": 1.0,
+      "recall": 0.8666666666666667,
+      "f1-score": 0.9285714285714286,
+      "support": 60.0
+    },
+    "THLE-2": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 60.0
+    },
+    "accuracy": 0.9555555555555556,
+    "macro avg": {
+      "precision": 0.9607843137254902,
+      "recall": 0.9555555555555556,
+      "f1-score": 0.9553571428571429,
+      "support": 180.0
+    },
+    "weighted avg": {
+      "precision": 0.9607843137254902,
+      "recall": 0.9555555555555556,
+      "f1-score": 0.9553571428571429,
+      "support": 180.0
+    }
+  },
+  "observation_confusion_matrix": [
+    [
+      60,
+      0,
+      0
+    ],
+    [
+      8,
+      52,
+      0
+    ],
+    [
+      0,
+      0,
+      60
+    ]
+  ],
+  "labels": [
+    "HCC-LM3",
+    "HepG2",
+    "THLE-2"
+  ],
+  "cell_accuracy": 0.9444444444444444,
+  "cell_macro_f1": 0.9440559440559441,
+  "cell_classification_report": {
+    "HCC-LM3": {
+      "precision": 0.8571428571428571,
+      "recall": 1.0,
+      "f1-score": 0.9230769230769231,
+      "support": 6.0
+    },
+    "HepG2": {
+      "precision": 1.0,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.9090909090909091,
+      "support": 6.0
+    },
+    "THLE-2": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 6.0
+    },
+    "accuracy": 0.9444444444444444,
+    "macro avg": {
+      "precision": 0.9523809523809524,
+      "recall": 0.9444444444444445,
+      "f1-score": 0.9440559440559441,
+      "support": 18.0
+    },
+    "weighted avg": {
+      "precision": 0.9523809523809523,
+      "recall": 0.9444444444444444,
+      "f1-score": 0.9440559440559441,
+      "support": 18.0
+    }
+  },
+  "cell_confusion_matrix": [
+    [
+      6,
+      0,
+      0
+    ],
+    [
+      1,
+      5,
+      0
+    ],
+    [
+      0,
+      0,
+      6
+    ]
+  ]
+}
